@@ -1,17 +1,33 @@
-# AI Tech Digest — 2026-11-27
+# AI Tech Digest — 2026-11-30
 
-## [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/)
-
-a ball will fall. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.
+## [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [AI on brink of making online security useless, mathematicians fear](https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8)
-
-https://archive.ph/4hRp8
+## [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Group chat where your AI talks behind your back](https://construct22.com/)
+## [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
+
+See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+
+https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
