@@ -1,11 +1,21 @@
-# AI Tech Digest — 2026-12-02
+# AI Tech Digest — 2026-12-03
 
-## [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+## [Task Force Realizing AI's Promise for All Americans](https://www.scsp.ai/realizing-ai-promise-for-all-americans/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+## [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
 
-https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
 
 <sub>source: https://hnrss.org/frontpage</sub>
