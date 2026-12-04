@@ -1,21 +1,27 @@
-# AI Tech Digest — 2026-12-03
+# AI Tech Digest — 2026-12-04
 
-## [Task Force Realizing AI's Promise for All Americans](https://www.scsp.ai/realizing-ai-promise-for-all-americans/)
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
+## [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+## [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+## [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+## [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+https://artificialanalysis.ai/models/qwen4-35b-a3b
 
 <sub>source: https://hnrss.org/frontpage</sub>
