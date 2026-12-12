@@ -1,5 +1,11 @@
-# AI Tech Digest — 2026-12-11
+# AI Tech Digest — 2026-12-12
 
-## [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
+## [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)
+
+Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI.
 
 <sub>source: https://hnrss.org/frontpage</sub>
