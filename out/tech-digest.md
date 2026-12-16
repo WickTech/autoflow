@@ -1,25 +1,35 @@
 # AI Tech Digest — 2026-12-16
 
-## [Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
+## [Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)
+
+I ask this here, because I see it here so often. All I feel is sadness, and maybe betrayal.
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-
-https://artificialanalysis.ai/evaluations/artificial-analysi...
+## [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+## [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
-
-Hacker News' speedy navigation is one of my favorite things about the site. I'm not sure if it's my network, my user profile, or HN itself.
+## [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
+## [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [OpenAI: Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
