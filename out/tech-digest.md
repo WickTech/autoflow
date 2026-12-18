@@ -1,19 +1,19 @@
-# AI Tech Digest — 2026-12-17
+# AI Tech Digest — 2026-12-18
 
-## [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
+## [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 
-My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. What drivers are there on linux, what hardware is required, what speeds can be reached?
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
-
-The bill was opposed by all opposing parties in Canada’s legislature. https://windscribe.com/blog/windscribe-is-leaving-canada/
+meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
+## [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 
-I'm 80. You can ask a follow-up, have one voice "tell me more," or sum up the table: where the voices agree, where they differ, and one thing to carry with you.
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
 
 <sub>source: https://hnrss.org/frontpage</sub>
