@@ -1,19 +1,25 @@
-# AI Tech Digest — 2026-12-18
+# AI Tech Digest — 2026-12-21
 
-## [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
-
-meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.
+## [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+## [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+## [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+## [OpenAI Voyager](https://openai.com/index/voyager/)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)
+
+<sub>source: https://hnrss.org/frontpage</sub>
+
+## [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
