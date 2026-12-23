@@ -1,44 +1,27 @@
-# AI Tech Digest — 2026-12-22
+# AI Tech Digest — 2026-12-23
 
-## [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
+## [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
 
-It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. It was an interesting idea that I wanted to revive.
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)
+They call it "modernizing". We can see a lower price and but cannot have it.
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-
-Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.
+## [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
-
-In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.
+## [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
+## [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
 
-Do you pay subscription or per token? What harness do you use?
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
-
-Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914
-"Opus 5.6's safeguards stopped the response above"
+A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+## [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
 
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+But over time AI safety is sure to get more and more rigorous... What happens when AI safety shifts from governing AI behavior to governing human behavior?
 
 <sub>source: https://hnrss.org/frontpage</sub>
