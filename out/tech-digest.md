@@ -1,27 +1,13 @@
-# AI Tech Digest — 2026-12-23
+# AI Tech Digest — 2026-12-24
 
-## [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
-
-They call it "modernizing". We can see a lower price and but cannot have it.
+## [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+## [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 <sub>source: https://hnrss.org/frontpage</sub>
 
-## [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
-
-A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.
-
-<sub>source: https://hnrss.org/frontpage</sub>
-
-## [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
-
-But over time AI safety is sure to get more and more rigorous... What happens when AI safety shifts from governing AI behavior to governing human behavior?
+## [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 
 <sub>source: https://hnrss.org/frontpage</sub>
